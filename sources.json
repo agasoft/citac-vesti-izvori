@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2026112801,
+  "version": 2026112901,
   "countries": [
     {"id":"RS","name":"Srbija","genitive":"Srbije"},
     {"id":"HR","name":"Hrvatska","genitive":"Hrvatske"},
@@ -29,6 +29,7 @@
     {"id":"rs-masina","country":"RS","name":"Mašina","url":"https://www.masina.rs/feed/"},
     {"id":"rs-mondo","country":"RS","name":"Mondo","url":"https://mondo.rs/rss/629/Naslovna"},
     {"id":"rs-n1","country":"RS","name":"N1 Srbija","url":"https://n1info.rs/feed/"},
+    {"id":"rs-nasportal","country":"RS","name":"Naš portal","url":"https://nasportal.info/feed/"},
     {"id":"rs-nedeljnik","country":"RS","name":"Nedeljnik","url":"https://www.nedeljnik.rs/feed/"},
     {"id":"rs-nin","country":"RS","name":"NIN","url":"https://www.nin.rs/rss/najnovije"},
     {"id":"rs-nova","country":"RS","name":"Nova","url":"https://nova.rs/feed/"},
