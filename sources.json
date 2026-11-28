@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2026112601,
+  "version": 2026112801,
   "countries": [
     {"id":"RS","name":"Srbija","genitive":"Srbije"},
     {"id":"HR","name":"Hrvatska","genitive":"Hrvatske"},
@@ -100,6 +100,7 @@
     {"id":"me-pobjeda","country":"ME","name":"Pobjeda","url":"https://rss.pobjeda.me/"},
     {"id":"me-analitika","country":"ME","name":"Portal Analitika","url":"https://rss.portalanalitika.me/"},
     {"id":"me-rse","country":"ME","name":"Radio Slobodna Evropa","url":"https://www.slobodnaevropa.org/api/zitorl-vomx-tpemomo"},
+    {"id":"me-rtnk","country":"ME","name":"Radio-televizija Nikšić","url":"https://rtnk.me/feed/"},
     {"id":"me-rtcg","country":"ME","name":"RTCG","url":"https://rtcg.me/vijesti/rss.html"},
     {"id":"me-vijesti","country":"ME","name":"Vijesti","url":"https://www.vijesti.me/rss"},
     {"id":"si-24ur","country":"SI","name":"24ur","url":"https://www.24ur.com/rss"},
